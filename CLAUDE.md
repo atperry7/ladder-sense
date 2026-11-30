@@ -10,8 +10,10 @@ build/test conventions only.
   fabric.mod.json and runs on all of 26.3.x.
 - `fabric_api_version` must stay on the `+26.3` branch. Don't add a fabric-api floor in
   fabric.mod.json above that, or 26.3 users get locked out.
-- Loom 1.17+ requires Gradle ≥ 9.5.0 — keep the wrapper (`gradle/wrapper/gradle-wrapper.properties`)
-  in step with the `loom_version`, or configuration fails with a "No matching variant" error.
+- Loom sets the Gradle floor (Loom 1.19 needs Gradle ≥ 9.8.0) — keep the wrapper
+  (`gradle/wrapper/gradle-wrapper.properties`) in step with the `loom_version`, or configuration
+  fails with "Plugin net.fabricmc:fabric-loom:… requires at least Gradle …" (older Gradle versions
+  report it as a "No matching variant" error).
 
 ## Game tests
 
