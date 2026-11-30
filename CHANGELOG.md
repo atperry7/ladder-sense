@@ -4,6 +4,12 @@ All notable changes to Ladder Sense are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+- **Relicensed under the MIT License** (previously CC0 1.0). Releases up to and including
+  1.4.0-rc.1 remain available under CC0.
+
 ## [1.4.0-rc.1] - 2026-11-30
 
 **Pre-release for Minecraft 26.4-pre-2** — does not run on 26.3.x. Requires Fabric Loader 0.20.0+,

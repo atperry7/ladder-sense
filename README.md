@@ -102,4 +102,4 @@ see the [Fabric Documentation](https://docs.fabricmc.net/develop/getting-started
 
 ## License
 
-Available under the CC0 license.
+Released under the [MIT License](LICENSE). Learn from it, fork it, ship it.
