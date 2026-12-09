@@ -82,7 +82,7 @@ this back into the file:
 
 ## Installation & multiplayer
 
-One jar covers all of Minecraft **26.3.x** (Fabric Loader ≥ 0.19.3, Fabric API, Java 25).
+One jar covers all of Minecraft **26.4.x** (Fabric Loader ≥ 0.20.0, Fabric API, Java 25).
 
 The mechanic runs in common (client + server) code, but Minecraft player movement is
 **client-authoritative** — your client computes your own climbing and the server accepts it. So:
@@ -102,4 +102,4 @@ see the [Fabric Documentation](https://docs.fabricmc.net/develop/getting-started
 
 ## License
 
-Available under the CC0 license.
+Released under the [MIT License](LICENSE). Learn from it, fork it, ship it.

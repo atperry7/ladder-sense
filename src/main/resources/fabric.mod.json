@@ -12,7 +12,7 @@
 		"sources": "https://github.com/atperry7/ladder-sense",
 		"issues": "https://github.com/atperry7/ladder-sense/issues"
 	},
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/ladder-sense/icon.png",
 	"environment": "*",
 	"entrypoints": {
@@ -32,7 +32,7 @@
 	],
 	"depends": {
 		"fabricloader": ">=0.19.3",
-		"minecraft": "~26.3",
+		"minecraft": "~26.4",
 		"java": ">=25",
 		"fabric-api": "*"
 	}
