@@ -4,11 +4,20 @@ All notable changes to Ladder Sense are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [1.4.0] - 2026-12-09
 
 ### Changed
+- **Updated to Minecraft 26.4.** A single jar now covers all of 26.4.x. The build pins to the
+  26.4 floor and the released jar declares `~26.4`, so it loads on every 26.4 patch.
 - **Relicensed under the MIT License** (previously CC0 1.0). Releases up to and including
   1.4.0-rc.1 remain available under CC0.
+- Bumped Fabric API to `0.169.3+26.4`, Fabric Loader to `0.20.1`, and Fabric Loom to
+  `1.19-SNAPSHOT`.
+- Raised the Gradle wrapper to `9.8.2` (Loom 1.19 requires at least 9.8.0).
+
+### Notes
+- 26.3.x users should stay on 1.3.0; 1.4.0 targets the 26.4 series.
+- All gametests pass against the official 26.4 release on a headless server.
 
 ## [1.4.0-rc.1] - 2026-11-30
 
@@ -70,6 +79,7 @@ Fabric API for 26.4, and Java 25.
   enabled by default.
 - GitHub release workflow that attaches the built jar to each tagged release.
 
+[1.4.0]: https://github.com/atperry7/ladder-sense/releases/tag/v1.4.0
 [1.4.0-rc.1]: https://github.com/atperry7/ladder-sense/releases/tag/v1.4.0-rc.1
 [1.3.0]: https://github.com/atperry7/ladder-sense/releases/tag/v1.3.0
 [1.2.0]: https://github.com/atperry7/ladder-sense/releases/tag/v1.2.0
